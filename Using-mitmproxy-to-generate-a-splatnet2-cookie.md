@@ -25,4 +25,4 @@
 
 8. Return your phone Wi-Fi settings back to normal (i.e. set Proxy back to "None").
 
-("Borrowed" from [splatnet2statink's Wiki page](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions)
+### Guide from [splatnet2statink's Wiki page](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions)

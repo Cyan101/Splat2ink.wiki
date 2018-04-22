@@ -1,7 +1,7 @@
 
 ## Using mitmproxy to generate a splatnet2 cookie
 
-1. Download mitmproxy by following this guide [https://docs.mitmproxy.org/stable/overview-installation/](here). Downloads are [https://github.com/mitmproxy/mitmproxy/releases](here).
+1. Download and Setup mitmproxy by following this guide [here](https://docs.mitmproxy.org/stable/overview-installation/). Downloads are [here](https://github.com/mitmproxy/mitmproxy/releases).
 
 2. Start up mitmweb by opening the downloaded file or run `./mitmweb` from your terminal.
 

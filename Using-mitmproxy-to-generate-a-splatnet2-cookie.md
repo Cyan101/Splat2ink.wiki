@@ -6,11 +6,16 @@
 2. Start up mitmweb by opening the downloaded file or run `./mitmweb` from your terminal.
 
 3. Find your computer's internal IP:
-**Windows:** Open CMD -> run `ipconfig` -> look for "IPv4 Address:" and save the following text.
-**Mac** System Prefrences -> Networking -> Select the one on top/connected and look for "has the IP Address:" and save the following text.
 
-4. **Android** Settings -> Wifi -> tap-hold the network you're connected to -> Modify/Change Settings -> Change Proxy to "Manual" -> Proxy Hostname is your IP Address from step 3 and the port is `8080`
-**iOS** Something similiar, don't have an iOS device to check.
+>**Windows:** Open CMD -> run `ipconfig` -> look for "IPv4 Address:" and save the following text.
+
+>**Mac** System Prefrences -> Networking -> Select the one on top/connected and look for "has the IP Address:" and save the following text.
+
+4. Connect to the proxy on your Android/iOS Device
+
+>**Android** Settings -> Wifi -> tap-hold the network you're connected to -> Modify/Change Settings -> Change Proxy to "Manual" -> Proxy Hostname is your IP Address from step 3 and the port is `8080`
+
+>**iOS** Something similiar, don't have an iOS device to check.
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your Android/iOS device and install the certificate.
 
